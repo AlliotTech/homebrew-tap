@@ -1,6 +1,6 @@
 cask "alt-tab-no-pro" do
-  version "11.10.2"
-  sha256 "d56b1bb3ae3854b8c797b6c49ad435b09cf19e9ddb11f5e91d83ef59aaa73175"
+  version "11.11.0"
+  sha256 "5a3b3087102029ac6f4b01b31d0af55f56e2967dea6b820292c4737ece8ea860"
 
   url "https://github.com/AlliotTech/alt-tab-macos/releases/download/v#{version}/AltTab-no-pro-#{version}.zip"
   name "AltTab no-pro"
