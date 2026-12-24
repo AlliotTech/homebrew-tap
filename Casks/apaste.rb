@@ -1,9 +1,9 @@
 cask "apaste" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.13.4"
-  sha256 arm:   "bd2d486580ff7f3a6d4208826234329a9a8b91d80a35e9d42ec3db55f94bb65a",
-         intel: "b4f1eb6c53c346b4e460358ffc9c142111d48e8b12ff384408f235523ea6129d"
+  version "0.14.0"
+  sha256 arm:   "5cdb8b286228e7dccbe8d06d43bbb791469ce3739758fde20be52e12108cef28",
+         intel: "9d242762af2d0bba7b31d28be2778c271747510d7d17cd1b592156b77451f44a"
 
   url "https://github.com/AlliotTech/aPaste/releases/download/v#{version}/aPaste-v#{version}-#{arch}.dmg"
   name "aPaste"
